@@ -1,6 +1,6 @@
 ### Hi, I'm Ahmed Agha
 
-Full-stack engineer and AI developer in Cairo, 8 years in. I build products end to end, and lately the tooling that keeps AI agents useful: agent definitions, skills, harnesses and MCP servers.
+Senior full-stack engineer and AI developer in Cairo, 8 years in. I build products end to end, and lately the tooling that keeps AI agents useful: agent definitions, skills, harnesses and MCP servers.
 
 #### What I'm building
 
